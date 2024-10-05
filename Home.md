@@ -1,10 +1,12 @@
 Graphed examples of the sh-flat containers benchmarked against std::map and std::unordered_map. These graphs shouldn't be taken as representative with any particular data on any particular system. They are only useful to show approximate algorithmic complexity. Please use the benchmark suite tailored to your purpose to select the best container.
 
+The y-axes are in average time per operation. The x-axes are in increasing size, but are not in scaled to number of elements or similar.
+
 # Find
 ![image](https://github.com/user-attachments/assets/fab7aa75-55d0-4b38-97c1-ac58348d9b2f)
 
 # Insert
-![image](https://github.com/user-attachments/assets/f7eaf56d-aa92-423b-b67c-e1b6cce78d85)
+![image](https://github.com/user-attachments/assets/faab3b38-235e-4df8-96c4-d43538f659c1)
 
 # Erase
 ![image](https://github.com/user-attachments/assets/b50e1a72-c7ee-4ea5-bf68-daa72ab2697c)
